@@ -56,6 +56,8 @@
           class="product-variant-id"
         >
 
+        <input type="hidden" name="attributes[ETA]" value="19th Jun 2026">
+
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}
