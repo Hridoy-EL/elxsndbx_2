@@ -144,18 +144,6 @@
     },
     "content_for_index": [],
     "blocks": {
-      "1530068250781986104": {
-        "type": "shopify://apps/fbp-fast-bundle/blocks/fast_bundle/9e87fbe2-9041-4c23-acf5-322413994cef",
-        "disabled": false,
-        "settings": {
-          "home": false
-        }
-      },
-      "pagefly-page-builder": {
-        "type": "shopify://apps/pagefly-page-builder/blocks/app-embed/83e179f7-59a0-4589-8c66-c0dddf959200",
-        "disabled": false,
-        "settings": {}
-      },
       "10969126820523750069": {
         "type": "shopify://apps/elx-chatbot/blocks/elx_chatbot_script/9c8b8a5a-afbd-41ba-ac8a-6111fbd35423",
         "disabled": false,
@@ -174,20 +162,32 @@
           "subscription_policy_url": ""
         }
       },
-      "18363274320096901237": {
-        "type": "shopify://apps/super-subscriptions/blocks/app-embed/cad569ae-4964-473f-a22b-e6b9b6c50d6a",
-        "disabled": false,
-        "settings": {}
-      },
       "3999180998444345382": {
         "type": "shopify://apps/convert-experiences/blocks/convert-tracking/2eacdd19-b384-4180-b32c-b323a6d9e27e",
         "disabled": false,
         "settings": {}
       },
-      "14082181514032464150": {
-        "type": "shopify://apps/o-request-a-quote/blocks/omgrfq_script/5f4ac0e6-8a57-4f3d-853e-0194eab86273",
+      "15683396631634586217": {
+        "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
         "disabled": false,
-        "settings": {}
+        "settings": {
+          "greeting_message": "",
+          "show_featured_products": true,
+          "featured_products": [],
+          "background_color": "#FFFFFF",
+          "font_color": "#121212",
+          "agent_invert_activator_colors": false,
+          "button_color": "#000000",
+          "button_icon": "hand_wave",
+          "button_text": "ask_anything",
+          "button_horizontal_position": "bottom_left",
+          "button_vertical_position": "lowest",
+          "agent_inherit_fonts": true,
+          "agent_font": "system_ui_n4",
+          "agent_font_size": 14,
+          "agent_activator_font_size": 16,
+          "agent_border_radius": 16
+        }
       }
     },
     "color_schemes": {
